@@ -1,12 +1,14 @@
-기본 사용법을 좀 더 간소화 시켜주는 API를 지칭(여러줄을 한줄로) / 지금 소개하는 것 이외에도 엄청 다양함
+## 정의
 
-Sugar = Operator
+* 기본 사용법을 좀 더 간소화 시켜주는 API를 지칭(여러줄을 한줄로) / 지금 소개하는 것 이외에도 엄청 다양함
 
- **[Operator의 종류](http://reactivex.io/documentation/operators.html) (각 설명 페이지에 존재하는 마블 그림에서 "화살표"는 Observable, "화살표의 색상"은 쓰레드, "|"는 onCompleted)**
+* Sugar = Operator
 
-> 그림을 이해하면 좀 더 쉽게 해당  Operator를 이해할 수 있음
+*  **[Operator의 종류](http://reactivex.io/documentation/operators.html) (각 설명 페이지에 존재하는 마블 그림에서 "화살표"는 Observable, "화살표의 색상"은 쓰레드, "|"는 onCompleted)**
+   > 그림을 이해하면 좀 더 쉽게 해당  Operator를 이해할 수 있음
 
-***
+
+## 대표적인 것들
 
 #### `just` : 데이터를 하나만 전달하면 될 때 / [설명](http://reactivex.io/documentation/operators/just.html)
 
@@ -49,7 +51,7 @@ func downloadJson(_ url: String) -> Observable<String?> {
 
 
 
-#### `Subscribe 간소화`
+#### Subscribe 간소화
 
 ```swift
 // 위에서 사용한 subscribe 간소화
@@ -60,7 +62,7 @@ _ = downloadJson(MEMBER_LIST_URL).subscribe(onNext: { print($0) },
 
 
 
-#### 쓰레드 분기 `observeOn, subscribeOn` / [설명](http://reactivex.io/documentation/operators/observeon.html)
+#### `observeOn, subscribeOn(쓰레드 분기)` / [설명](http://reactivex.io/documentation/operators/observeon.html)
 
 > observeOn 이외에도 map, filter등도 사용된다.
 
