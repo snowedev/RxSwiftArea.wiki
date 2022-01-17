@@ -1,0 +1,1 @@
+[RxSwift+MVVM 4시간 끝내기 시즌 2 모임 종합편](https://www.youtube.com/watch?v=iHKBNYMWd5I)을 통해 공부한 지식들입니다.
