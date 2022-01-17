@@ -161,11 +161,11 @@ class ViewController: UIViewController {
 
 그리고..
 
-* ### **`RxSwift`** 
+* **`RxSwift`** 
 
+***
 
-
-### 3. RxSwift의 등장
+## 3. RxSwift의 등장
 
 `RxSwift의 목적`: **비동기적으로 생겨나는 데이터(나중에 생기는 데이터)를 클로저로 주지않고 return 값으로 줄 수 있게 만들기 위해 만들어진 유틸리티**
 
@@ -241,9 +241,9 @@ class ViewController: UIViewController {
 
 ```
 
+***
 
-
-### 4. Observable의 생명주기  / create(), subscribe()
+## 4. Observable의 생명주기  / create(), subscribe()
 
 `Observable의 생명주기` 
 
@@ -336,11 +336,9 @@ class ViewController: UIViewController {
 
 > RxSwift의 기본 사용법
 
----
+***
 
-
-
-## Sugar API
+## 5. Sugar API
 
 기본 사용법을 좀 더 간소화 시켜주는 API를 지칭(여러줄을 한줄로) / 지금 소개하는 것 이외에도 엄청 다양함
 
