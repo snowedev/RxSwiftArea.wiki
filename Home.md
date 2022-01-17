@@ -477,9 +477,6 @@ _ = downloadJson(MEMBER_LIST_URL)
             })
     }
     ```
-
-    <img width=20% src="https://user-images.githubusercontent.com/42789819/132992454-4680d378-565d-4c1f-997f-488de4677b3f.png">
-
 ---
 
 ## 여기까지 배운거 총 정리 1:30:00~
