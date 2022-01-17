@@ -2,9 +2,9 @@
 
 * RxSwift : **비동기적으로 생겨나는 데이터(나중에 생기는 데이터)를 클로저로 주지않고 return 값으로 줄 수 있게 만들기 위해 만들어진 유틸리티**
 
-* RxSwift에서는 `나중에오면` == `subscribe` / `나중에생기는데이터` == `Observable`
+* RxSwift에서는 `나중에생기는데이터` == `Observable`
 
-* 나중에 생기는 데이터를 사용할 때에는 `subscribe`을 통해 사용하면 된다.
+* 나중에 생기는 데이터(`Observable`)를 사용할 때에는 `subscribe`을 통해 사용하면 된다.
 
 * 사용할 때 event가 오는데 그 event의 종류는 `.next`, `.completed`, `.error` 세가지이다.
 
