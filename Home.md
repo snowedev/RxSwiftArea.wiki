@@ -4,19 +4,21 @@
 
 ## RxSwift를 사용한 비동기 프로그래밍
 
-<img width=20% src="https://user-images.githubusercontent.com/42789819/132990134-59fbc960-0620-429a-9507-a1674ed4ea66.png">
+<img align="right" width=20% src="https://user-images.githubusercontent.com/42789819/132990134-59fbc960-0620-429a-9507-a1674ed4ea66.png">
 
-### 1. 동기 / 비동기
+## 1. 동기 / 비동기
 
-초단위로 시간이 계속 흐르는 `타이머`가 있고 Json을 `Load`할 수 있는 버튼이 있다고 할 때 `Load`를 눌렀을 때 `타이머`가 멈추지 않으면서 `Load`에 따른 동작도 동시에 병행되려면 **이 작업은 모두 비동기적으로 이루어져야한다. ** 
-
+초단위로 시간이 계속 흐르는 `타이머`가 있고 Json을 `Load`할 수 있는 버튼이 있다고 할 때 `Load`를 눌렀을 때 `타이머`가 멈추지 않으면서 `Load`에 따른 동작도 동시에 병행되려면 **이 작업은 모두 비동기적으로 이루어져야한다.**  
 > 동기적으로 이루어진다면 Load 버튼을 누름과 동시에 데이터를 받아오기 전까지 타이머는 멈출것이다.
 
+
+***
 
 
 그러면 Load에 대한 동작 코드를 이렇게 짤 수 있다.  
 
-이 때, 고려해야할 것은 UI 처리는 Main에서 이루어져야한다는 것이다. 그렇기 때문에 데이터를 받아오는 부분만 Concurrent Queue인 global() 쓰레드에서 처리해주었다.
+이 때, 고려해야할 것은 UI 처리는 Main에서 이루어져야한다는 것이다.  
+그렇기 때문에 데이터를 받아오는 부분만 Concurrent Queue인 global() 쓰레드에서 처리해주었다.
 
 ```swift
 let MEMBER_LIST_URL = "https://my.api.mockaroo.com/members_with_avatar.json?key=44ce18f0"
@@ -81,9 +83,9 @@ func downloadJson(_ url: String, _ completion: @escaping(String?) -> Void) {
     } 
 ```
 
+*** 
 
-
-### 2. 불편함에서 온 아이디어
+## 2. 불편함에서 온 아이디어
 
 애초에 탈출 클로저를 사용하지 않고 비동기로 생긴 데이터를 return 값으로 받을 수 있다면 보다 코드가 간결해질텐데..
 
