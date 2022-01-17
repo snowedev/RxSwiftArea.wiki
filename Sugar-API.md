@@ -64,7 +64,8 @@ _ = downloadJson(MEMBER_LIST_URL).subscribe(onNext: { print($0) },
 
 #### `observeOn, subscribeOn(쓰레드 분기)` / [설명](http://reactivex.io/documentation/operators/observeon.html)
 
-> observeOn 이외에도 map, filter등도 사용된다.
+> observeOn 이외에도 map, filter등도 사용된다.  
+> observeOn: DownStream(밑에 있는 쓰레드에 영향), subscribeOn: UpStream(맨 위쪽 쓰레드부터 영향)
 
 UI처리를 Main Thread해야하니까 써야하는 main 큐 간소화
 
@@ -78,6 +79,7 @@ case .next(let json) :
 // 위에서 사용한 subscribe 간소화
 _ = downloadJson(MEMBER_LIST_URL)
 	// observeOn: UI처리를 Main Thread해야하니까 써야하는 main 큐 간소화
+        // MainQueue, ConcurrentQueue를 Wrappin한 Scheduler를 사용한다
 	.observeOn(MainScheduler.instance)
 	// subscribeOn: observeOn을 제외한 나머지 동작들을 어느 쓰레드에서 할것인지 정함: Operator
 	.subscribeOn(ConcurrentDispatchQueueScheduler(qos: .default))
