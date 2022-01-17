@@ -5,10 +5,14 @@
 _1. create_  
 
 _2. Subscribe_ ➡️ 이 때 `Observable`이 실행됨 그냥 `Observable`을 만든다고 실행되지 않음  
+> Observable을 사용하면 event가 오는데 그 event의 종류는 `.next`, `.completed`, `.error` 세가지이다.
+> * `.next`: 데이터가 전달될 때
+> * `.completed`: 데이터가 완전히 다 전달되고 끝났을 때
+> * `.error`: 에러났을 때 
 
 _3. onNext_  
 
-_---- 끝 ----_  
+_---- 1차적으로는 끝 이후에는 데이터의 전달 성공/실패 여부에 의한 분기 ----_  
 
 _4. onCompleted / onError_  
 > onCompleted / onError 뭐가 되더라도 결국 끝 지점은  Disposed  
