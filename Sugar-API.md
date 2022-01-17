@@ -6,9 +6,9 @@ Sugar = Operator
 
 > 그림을 이해하면 좀 더 쉽게 해당  Operator를 이해할 수 있음
 
+***
 
-
-###  `just` : 데이터를 하나만 전달하면 될 때 / [설명](http://reactivex.io/documentation/operators/just.html)
+#### `just` : 데이터를 하나만 전달하면 될 때 / [설명](http://reactivex.io/documentation/operators/just.html)
 
 ```swift
 func downloadJson(_ url: String) -> Observable<String?> {
@@ -35,7 +35,7 @@ func downloadJson(_ url: String) -> Observable<Array?> {
 
 
 
-### `from`: 데이터를 나눠서 보낼 때 / [설명](http://reactivex.io/documentation/operators/from.html)
+#### `from`: 데이터를 나눠서 보낼 때 / [설명](http://reactivex.io/documentation/operators/from.html)
 
 ```swift
 func downloadJson(_ url: String) -> Observable<String?> {
@@ -49,7 +49,7 @@ func downloadJson(_ url: String) -> Observable<String?> {
 
 
 
-### `Subscribe 간소화`
+#### `Subscribe 간소화`
 
 ```swift
 // 위에서 사용한 subscribe 간소화
@@ -60,7 +60,7 @@ _ = downloadJson(MEMBER_LIST_URL).subscribe(onNext: { print($0) },
 
 
 
-### 쓰레드 분기 `observeOn, subscribeOn` / [설명](http://reactivex.io/documentation/operators/observeon.html)
+#### 쓰레드 분기 `observeOn, subscribeOn` / [설명](http://reactivex.io/documentation/operators/observeon.html)
 
 > observeOn 이외에도 map, filter등도 사용된다.
 
@@ -88,7 +88,7 @@ _ = downloadJson(MEMBER_LIST_URL)
 
 
 
-### Stream의 분리 및 병합 
+#### Stream의 분리 및 병합 
 
 * [`merge`](http://reactivex.io/documentation/operators/merge.html) : 그림처럼 Observable들이 나오는 족족 하나로 합쳐 주는 역할을 한다. 
 
