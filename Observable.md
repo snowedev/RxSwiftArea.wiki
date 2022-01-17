@@ -1,20 +1,23 @@
-`Observable의 생명주기` 
+## Observable의 생명주기
 
-> 동작이 끝난 Observable은 재사용하지 못함
+> 동작이 끝난 `Observable`은 재사용하지 못함
 
-1. create
+_1. create_  
 
-2. Subscribe -> 이 때 Observable이 실행됨 그냥 Observable을 만든다고 실행되지 않음
+_2. Subscribe_ ➡️ 이 때 `Observable`이 실행됨 그냥 `Observable`을 만든다고 실행되지 않음  
 
-3. onNext
+_3. onNext_  
 
-   ---- 끝 ----
+_---- 끝 ----_  
 
-4. onCompleted / onError
+_4. onCompleted / onError_  
+> onCompleted / onError 뭐가 되더라도 결국 끝 지점은  Disposed  
 
-5. Disposed
+_5. Disposed_  
 
-   > 4번에서 onCompleted / onError 뭐가 되더라도 결국 끝 지점은  Disposed
+---
+
+## RxSwift의 기본 사용법
 
 ```swift
 import RxSwift
@@ -86,5 +89,3 @@ class ViewController: UIViewController {
 }
 
 ```
-
-> RxSwift의 기본 사용법
