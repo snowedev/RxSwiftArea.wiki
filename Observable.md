@@ -1,5 +1,3 @@
-## 4. Observable의 생명주기  / create(), subscribe()
-
 `Observable의 생명주기` 
 
 > 동작이 끝난 Observable은 재사용하지 못함
