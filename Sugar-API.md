@@ -124,7 +124,8 @@ _ = downloadJson(MEMBER_LIST_URL)
     @IBAction func onLoad() {
         editView.text = ""
         setVisibleWithAnimation(activityIndicator, true)
-    
+        
+        private var disposeBag = DisposeBag()
         let jsonObservable = downloadJson(MEMBER_LIST_URL)
         let helloObservable = Observable.just("Hello World")
       
@@ -137,5 +138,24 @@ _ = downloadJson(MEMBER_LIST_URL)
                 self.setVisibleWithAnimation(self.activityIndicator, false)
                 
             })
+            // disposeBag이 현재 ViewController의 멤버변수이다.
+            // 따라서 ViewController가 deinit될 때 DisposeBag에 담긴 애들 참조 해제가 되도록 만들어준 것
+            .disposed(by: disposeBag)
+
     }
     ```
+
+
+#### 클로져 & 메모리 참조해제
+* 기존 diposeBag은 현재 DisposeBag이 멤버 변수로 존재하는 클래스가 참조 해제가 되어야 발동이 된다. 그래서 weak self를 함께 써주곤 한다
+* [weak self]로 순환 참조를 예방할 수 있는 방법이 있지만 Rx의 경우 강제적으로 dispose를 시켜주는 방법도 존재한다.
+* 이 방법을 사용하면 weak self를 쓰지 않고도 순환 참조를 예방할 수 있다 
+
+```swift
+override func didMove(toParentViewController parent: UIViewController?) {
+    super.didMove(toParentViewController: parent)
+    if parent == nil { disposeBag = DisposeBag() }
+}
+```
+* ViewController가 사라지는 시점을 잡아서 dispose를 강제시키면 메모리를 통제할 수 있다(예방의 방법 중 하나일 뿐 너무 믿지는 말자)
+
