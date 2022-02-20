@@ -2,10 +2,10 @@
 
 ## [CombineLatest](https://reactivex.io/documentation/operators/combinelatest.html)
 
+_(직역) 두개의 Observable에 의해 아이템(값)이 방출되면, 지정된 함수를 통해 각 Observable에서 최근에 방출된 값을 결합하고 이 함수의 결과에 따라 결합된 값들을 방출(return)합니다. CombineLatest 연산자(operator)는 `Zip` 과 유사한 방식으로 동작합니다. 차이점이라 할 것은, Zip은 이미 Zip연산이 이루어진 애들이 아니라 새롭게 추가된 값에 대해서만 zip 연산 을 수행한다는 점 입니다._    
+
 <img width="568" align="right" alt="Screen Shot 2022-02-20 at 8 41 43 PM" src="https://user-images.githubusercontent.com/42789819/154842452-ef28e48d-e9df-4f8b-9edf-6389160585e9.png">
 
-
-(직역) 두개의 Observable에 의해 아이템(값)이 방출되면, 지정된 함수를 통해 각 Observable에서 최근에 방출된 값을 결합하고 이 함수의 결과에 따라 결합된 값들을 방출(return)합니다. CombineLatest 연산자(operator)는 `Zip` 과 유사한 방식으로 동작합니다. 차이점이라 할 것은, Zip은 이미 Zip연산이 이루어진 애들이 아니라 새롭게 추가된 값에 대해서만 zip 연산 을 수행한다는 점 입니다.  
 
 그림에서 1, A가 결합되어 1A가 되고 새롭게 B라는 값이 방출되었을 때, Zip은 이미 결합이 되었던 1,A는 무시하고 새롭게 추가될 값을 기다립니다. 그림에서는 2가 추가되면서 2B가 방출되겠죠?
 
