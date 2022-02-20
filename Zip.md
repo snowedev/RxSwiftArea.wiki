@@ -2,6 +2,8 @@
 
 _(직역) 특정 함수를 통해 여러 Observable들의 방출값들을 결합하여 하나의 값을 방출해준다._  
 
+***
+
 <img width="562" align="right" alt="Screen Shot 2022-02-20 at 9 27 45 PM" src="https://user-images.githubusercontent.com/42789819/154842466-4f975d5a-e30e-44d0-8945-5b916cd10b3d.png">  
 
 
