@@ -10,3 +10,4 @@
 ## Operators
 
 * #### [CombineLatest](https://github.com/snowedev/RxSwiftArea/wiki/CombineLatest)
+* #### [Zip](https://github.com/snowedev/RxSwiftArea/wiki/Zip)
