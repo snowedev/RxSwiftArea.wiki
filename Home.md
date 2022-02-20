@@ -1,4 +1,4 @@
-## TOC
+### Rx+MVVM 4시간
 
 #### 1~4
 * [1교시] 개념잡기 - RxSwift를 사용한 비동기 프로그래밍
@@ -14,6 +14,6 @@
 
 ***
 
-#### Operators
+### Operators
 * CombineLatest
 * Zip
