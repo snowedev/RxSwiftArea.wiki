@@ -5,8 +5,6 @@
 3. #### [Observable](https://github.com/snowedev/RxSwiftArea/wiki/Observable)
 4. #### [Sugar API](https://github.com/snowedev/RxSwiftArea/wiki/Sugar-API)
 
----
-
 ## Operators
 
 * #### [CombineLatest](https://github.com/snowedev/RxSwiftArea/wiki/CombineLatest)
